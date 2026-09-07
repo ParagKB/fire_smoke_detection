@@ -1,0 +1,6 @@
+venv/
+dataset/archive/data/
+__pycache__/
+*.pyc
+runs/detect/runs/*/weights/*.pt
+test_videos/*.mp4
